@@ -1,1 +1,0 @@
-Copy the final internship report PDF into this folder before submitting the repository. Do not upload a report with unverified dashboard figures as if they were live-verified.
